@@ -1,12 +1,9 @@
 ## Meowdy, I'm Vic 👋🏼
 Looks like you found me! 
-- 🐈‍⬛ I'm a Texas-based <s>cat</s>, er human, co-creating the future with artists, technologists, and friends.
+- 🐈‍⬛ I'm a migrating Texan <s>cat</s>, er human, co-creating the future with artists, technologists, and friends.
+- 📍 Currently in La Ciudad de México, Mexico, and am heading back to a little homebase in Ecuador next
 - ✨ I use they/them pronouns 
 - 🌀 I'm working on various projects which I'll share below~
-
-## ⭐️ Open Austin
-Open Austin is a 501c3 non-profit that addresses local social and civic challenges through creative uses of technology. The current Executive Director is [Liani Lye](https://github.com/lianilychee). I once served as the Co-Captain and Communications Lead. Now I'm an avid supporter. Find me online in the Slack occasionally.
-Explore the [GitHub](https://github.com/open-austin) | Check out the [website](https://github.com/open-austin) | Say Hello in [Slack](https://open-austin.slack.com/ssb/redirect)
 
 ## 🌙 26 Moons Creative 
 26 Moons Creative houses my multi-faceted personal work. I have two projects currently active under 26 Moons and am available to provide services for others. 
